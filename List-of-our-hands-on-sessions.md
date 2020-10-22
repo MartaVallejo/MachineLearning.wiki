@@ -1,1 +1,4 @@
-This page will be a point of entrance for the different Jupyter/IPython notebooks that we will see during our hands-on sessions
+This page will be a point of entrance for the different Jupyter/IPython notebooks that we will see during our hands-on sessions.
+
+## Table of content
+* Wiki page with an extensive list of Notebooks and other material. [A gallery of interesting Jupyter Notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#introductory-tutorials)
