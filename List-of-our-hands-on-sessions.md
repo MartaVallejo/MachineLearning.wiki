@@ -1,0 +1,1 @@
+This page will be a point of entrance for the different Jupyter/IPython notebooks that we will see during our hands-on sessions
