@@ -5,5 +5,6 @@ This page will be a point of entrance for the different Jupyter/IPython notebook
 * Jupyter notebook with the examples about Python indexation. [Indexing Notebook](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=IndexingPython.ipynb)
 * Jupyter notebook related to our data pre-processing session. [Preprocessing Notebook](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=DataPreprocessing.ipynb)
 * Jupyter notebook about linear regression and a simple testing mechanism in machine learning. [Linear Regression Notebook](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=HoldOutValidationLinearModels.ipynb)
+* Easy Jupyter notebook with the code to see multicollinearity in your features [multicollinearity](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=Multicollinearity.ipynb)
 * Jupyter notebook about polynomial regression and how to test the best polynomial degree using cross-validation. [Polynomial regression and cross-validation Notebook](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=CrossValidationLinearModels.ipynb)
 
