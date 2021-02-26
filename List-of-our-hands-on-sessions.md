@@ -9,4 +9,4 @@ This page will be a point of entrance for the different Jupyter/IPython notebook
 * Jupyter notebook about polynomial regression and how to test the best polynomial degree using cross-validation. [Polynomial regression and cross-validation Notebook](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=CrossValidationLinearModels.ipynb)
 * Jupyter notebook about Clustering and the K-means algorithm. [K-means algorithm](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=K-MeansAlgorithm.ipynb)
 * Jupyter notebook regarding Hierarchical Clustering. [Hierarchical Clustering](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=hierarchicalDendrogram.ipynb)
-* Another Jupyter notebook that shows how to deal with decision trees. [Decision Trees.]()
+* Another Jupyter notebook that shows how to deal with decision trees. [Decision Trees.](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=DecisionTreeClassifier.ipynb)
